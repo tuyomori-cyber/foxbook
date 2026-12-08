@@ -1,13 +1,13 @@
 # Current State
 
-Updated: 1795269298
+Updated: 1796478117
 
 Now:
-- Done: 指定された登場人物による正常系の詳細シーケンス草案を作成。
-- Pending: 橋渡し方式、状態照会API、要求ID付き操作は未確定。
+- Done: 非アクティブ化・復帰、パネル切替、ブラウザ終了時のマイク解放を利用者が確認。
+- Pending: Voice Editorとの競合をFirefox実機で確認。
 
 Next:
-- 詳細シーケンスを確認し、未確定の接続・状態管理を検討する。
+- Voice Editorとの通常のタブ切替時の操作性を確認する。
 
 Constraints:
 - Keep session.md short and optimized for Codex resumption.

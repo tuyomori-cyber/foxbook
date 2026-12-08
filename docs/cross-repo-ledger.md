@@ -36,10 +36,17 @@ Focodexの回答を読み取り専用の別画面へ共有し、Markdownビュ�
 - [環境台帳](operations/environments.md)
 - [検証マトリクス](operations/verification-matrix.md)
 - [設計判断](decisions/)
+- 低優先度・未検証: Firefox分割ビューでTHE SESSION TOOLSとVoice Editorを並べ、左右の操作フォーカス切替時のアクティブ判定、マイク解放・再取得と排他を確認する。
 
 ## 直近の横断運用変更
 
 以下は記録時点の履歴であり、現状・未確認範囲は最新の記録と各正本を参照する。
+
+- 2026-12-05: 利用者がFirefoxでTHE SESSION TOOLSの非アクティブ化・復帰、チューナーとメトロノームの切替、ブラウザ終了時のマイク解放・再取得を確認。Voice Editorとの競合は未確認。[検証記録](operations/verification-matrix.md)
+
+- 2026-12-05: 通常KWS待機と別接続の録音・チューナー・KWSの同時取得を`BUSY`で防止し、停止・取消・切断時の回収順序を修正。接続間排他を自動試験済み、Firefox実機は未確認。[共有契約](interfaces/the-session-tools--foxbook-speech.md)
+
+- 2026-12-05: THE SESSION TOOLSの音声待機について、同一接続の重複起動防止と停止完了後の応答をfoxbook-speechに実装し、自動試験を追加。Firefox実機での回収確認は未実施。[共有契約](interfaces/the-session-tools--foxbook-speech.md)
 
 - 2026-11-21: 起動時の確認で少なくとも一つの対象アプリに操作可能な操作があれば音声受付を開始し、他の対象が利用不可でも利用可能な対象を使う方針。管理UIにWake Wordと各対象の状態を折りたたみ可能に表示する。詳細設計・実装・検証は未完了。[草案](decisions/音声操作要求の状態と照会_草案.md)
 
